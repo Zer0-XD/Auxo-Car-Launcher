@@ -1,0 +1,20 @@
+<resources>
+    <style name="Theme.DashFlow" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:colorControlHighlight">@color/ripple</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:fontFamily">@font/figtree_regular</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowAnimationStyle">@style/Motion</item>
+        <item name="android:alertDialogTheme">@style/Dialog.DashFlow</item>
+    </style>
+
+    <style name="Dialog.DashFlow" parent="android:Theme.Material.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/dialog</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:fontFamily">@font/figtree_regular</item>
+    </style>
+</resources>

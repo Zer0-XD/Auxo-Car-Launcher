@@ -1,0 +1,190 @@
+# How the entrance says a driver's name. Read by SpokenName.kt.
+# "clip: spellings" gives other spellings of a recording in names/.
+# "/sounds/ spellings" tells the built-in voice how to say a name it would misread (X-SAMPA, US English set).
+aamir: amir aamer amer عامر
+abdullah: abdulla abdallah عبداللہ عبدالله
+adnan: عدنان
+ahmed: ahmad ahmet احمد
+ahsan: احسن
+aiman: ayman ایمن
+akbar: اکبر
+ali: aly علی
+alina: aleena علینہ
+ammar: عمار
+amna: aamna amnah آمنہ
+anam: anum انعم
+arif: aarif عارف
+arslan: arsalan ارسلان
+asad: assad اسد
+asif: aasif آصف
+atif: aatif عاطف
+ayesha: aisha aysha ayisha aishah عائشہ عائشة
+babar: baber babur بابر
+bilal: belal bilaal بلال
+danish: daanish دانش
+daniyal: danyal daniyaal danial دانیال
+fahad: fahd فہد فهد
+faisal: faysal feisal فیصل
+farhan: فرحان
+fatima: fatimah fatema fathima فاطمہ فاطمة
+hamid: حامد
+hamza: hamzah حمزہ حمزة
+haris: harris haaris harith حارث
+hassan: hasan حسن
+hina: حنا
+hira: حرا
+hussain: hussein husain husein hossain hussien حسین
+huzaifa: huzayfa huzaifah حذیفہ
+ibrahim: ebrahim ابراہیم ابراهیم
+imran: عمران
+iqra: iqrah اقرا اقراء
+irfan: erfan عرفان
+javed: javaid jawed جاوید
+jawad: جواد
+junaid: junayd junaed جنید
+kamran: کامران
+khadija: khadijah khadeeja khadeejah خدیجہ
+khalid: khaled خالد
+khurram: khuram خرم
+mahnoor: mehnoor ماہنور
+maryam: mariam mariyam مریم
+mehwish: mahwish مہوش
+moiz: moeez muiz moez معیز معز
+muhammad: mohammad mohammed muhammed mohamed mohamad muhamad mohd md محمد
+mustafa: mustapha mostafa moustafa مصطفی
+nadeem: ندیم
+naveed: navid نوید
+nida: ندا
+noman: nauman nouman numan نعمان
+owais: awais uwais ovais اویس
+qasim: kasim qasem قاسم
+rabia: رابعہ
+rashid: rasheed rashed راشد
+raza: رضا
+rehan: raihan rayhan ریحان
+rizwan: rizvan رضوان
+saad: سعد
+saba: صبا
+sajid: ساجد
+salman: سلمان
+sameer: samir سمیر
+sana: sanaa ثنا ثناء
+saqib: sakib saquib ثاقب
+sara: sarah سارہ سارة
+shahid: شاہد
+shahzad: shehzad shahzaad shehzaad شہزاد
+shayan: shayaan شایان
+shoaib: shuaib shoib شعیب
+sohail: suhail sohel سہیل
+taimoor: taimur temur تیمور
+talha: طلحہ
+tariq: tarik tarek tareq طارق
+umar: omar umer omer عمر
+usman: osman uthman othman عثمان
+uzair: عزیر
+waleed: walid ولید
+waqas: وقاص
+yousuf: yusuf yousaf yousef youssef yusef یوسف
+zain: zayn زین
+zainab: zaynab zeinab زینب
+zara: زارا
+zeeshan: zeshan zishan ذیشان
+zubair: zubayr zubayer زبیر
+/"A:bdUl/ abdul abdal عبدل
+/V"bA:s/ abbas عباس
+/{f"zVl/ afzal افضل
+/V"li:n/ aleen
+/{"li:ze_I/ alizeh alizay علیزہ
+/V"mi:n/ amin ameen امین
+/V"mi:r\/ ameer امیر
+/V"mi:r\V/ ameera amira
+/V"na_IV/ anaya عنایہ
+/V"ni:s/ anees anis انیس
+/"{nwA:r\/ anwar انور
+/"A:kIb/ aqib aaqib عاقب
+/"A:r\i:Vn/ aryan aaryan آریان
+/"A:jA:n/ ayaan ayan ایان
+/V"zi:m/ azeem azim عظیم
+/V"zi:z/ aziz azeez عزیز
+/"{zh@`/ azhar اظہر
+/bV"Si:r\/ bashir basheer بشیر
+/"bUSr\A:/ bushra بشری
+/E"sA:n/ ehsan احسان
+/E"mA:n/ eman iman ایمان
+/"fVzVl/ fazal فضل
+/"fIzA:/ fiza fizza فضہ
+/"hA:di:/ hadi ہادی
+/hV"fi:z/ hafeez حفیظ
+/"hA:fIz/ hafiz حافظ
+/hV"mi:d/ hameed حمید
+/hV"r\u:n/ haroon harun ہارون
+/hVs"ne_In/ hasnain husnain حسنین
+/IS"fA:k/ ishfaq اشفاق
+/I"d_ZA:z/ ijaz ejaz اعجاز
+/Ik"bA:l/ iqbal اقبال
+/"kA:SIf/ kashif کاشف
+/kV"r\i:m/ kareem karim کریم
+/"kA:sIm/ kaseem
+/"kA:n/ khan خان
+/kV"wA:r\/ khawar خاور
+/"kIz@`/ khizar khizer khizr خضر
+/lV"ti:f/ latif lateef لطیف
+/mV"A:z/ maaz muaz معاذ
+/"mA:hV/ maha ماہا
+/"ma_Ir\V/ maira mahira مائرہ
+/"mA:lIk/ malik ملک
+/mVn"su:r\/ mansoor mansur منصور
+/"mA:sUm/ masoom معصوم
+/mV"su:d/ masood masoud مسعود
+/mU"bVS@`/ mubashir mubashar مبشر
+/mU"bi:n/ mubeen mubin مبین
+/mUn"i:b/ muneeb munib منیب
+/mU"ni:r\/ muneer munir منیر
+/mU"r\A:d/ murad مراد
+/"m@`tVzV/ murtaza مرتضی
+/mU"zVmIl/ muzammil مزمل
+/nV"i:m/ naeem naim نعیم
+/"nA:s@`/ nasir naseer nasser ناصر
+/"nVbi:l/ nabeel nabil نبیل
+/"nu:r\/ noor nur نور
+/"@_UmE@`/ omair umair عمیر
+/"kA:zi:/ qazi قاضی
+/"kVm@`/ qamar قمر
+/r\V"fe_I/ rafay رافع
+/"r\A:hi:l/ raheel rahil راحیل
+/r\V"hi:m/ rahim raheem رحیم
+/r\E"mA:n/ rehman rahman رحمن رحمان
+/r\V"mi:z/ rameez ramiz رمیز
+/r\i:"A:z/ riaz riyaz ریاض
+/r\Uk"sA:r\/ rukhsar رخسار
+/"sA:dIk/ sadiq صادق
+/sV"i:d/ saeed said syeed سعید
+/sV"li:m/ saleem salim سلیم
+/"sa_IjVd/ syed sayed sayyid سید
+/sa_If/ saif سیف
+/SA:"hi:n/ shaheen شاہین
+/"SA:n/ shan شان
+/SV"r\i:f/ sharif shareef شریف
+/Se_Ik/ sheikh shaikh شیخ
+/SE"r\jA:r\/ shehryar shahryar sheheryar شہریار
+/sI"di:k/ siddique siddiq صدیق
+/"su:fjA:n/ sufyan sufian سفیان
+/"s@_Ubi:V/ sobia صوبیہ
+/su:lE"mA:n/ suleman sulaiman suleiman سلیمان
+/sUl"tA:n/ sultan سلطان
+/"tA:h@`/ tahir طاہر
+/tVl"A:l/ talal طلال
+/tVn"vi:r\/ tanveer tanvir تنویر
+/tVk"i:/ taqi تقی
+/U"me_ImV/ umaima
+/U"sA:mV/ usama osama usamah اسامہ
+/V"si:m/ waseem wasim وسیم
+/wV"kA:r\/ waqar وقار
+/wV"hi:d/ waheed wahid وحید
+/"jA:s@`/ yasir yasser یاسر
+/"ju:nIs/ younis younas yunus یونس
+/zV"fA:r\/ zafar ظفر
+/zV"hi:r\/ zaheer zahir ظہیر
+/"zA:hId/ zahid زاہد
+/z@_U"he_Ib/ zohaib zuhaib زوہیب
+/zU"le_IkA:/ zulekha zulaikha زلیخا

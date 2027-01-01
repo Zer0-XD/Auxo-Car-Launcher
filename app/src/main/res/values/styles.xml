@@ -1,0 +1,24 @@
+<resources>
+    <style name="Motion" parent="android:Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/open_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/open_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/close_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/close_out</item>
+    </style>
+
+    <style name="IconButton">
+        <item name="android:background">@drawable/round_ripple</item>
+        <item name="android:scaleType">center</item>
+        <item name="android:tint">@color/text_primary</item>
+    </style>
+
+    <style name="StatValue">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+</resources>

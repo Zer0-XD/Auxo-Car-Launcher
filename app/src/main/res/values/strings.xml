@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Auxo</string>
+    <string name="all_apps">Apps</string>
+    <string name="settings">Settings</string>
+    <string name="home">Home</string>
+    <string name="back">Back</string>
+    <string name="dock_hint">Long-press an app to pin it here</string>
+    <string name="pinned">Pinned to dock</string>
+    <string name="unpinned">Removed from dock</string>
+    <string name="dock_full">Dock is full</string>
+    <string name="cannot_open">Cannot open this app</string>
+    <string name="media_service_label">Auxo media access</string>
+    <string name="gps_waiting">Waiting for GPS</string>
+    <string name="gps_off">GPS is off</string>
+    <string name="location_needed">Tap to allow location</string>
+    <string name="nothing_playing">Nothing playing</string>
+    <string name="tap_play">Press play to start</string>
+    <string name="enable_media_access">Show track info</string>
+    <string name="enable_media_detail">Tap to allow music access</string>
+    <string name="no_settings_screen">This device has no screen for that setting</string>
+    <string name="previous">Previous track</string>
+    <string name="play_pause">Play or pause</string>
+    <string name="next">Next track</string>
+    <string name="recenter">Follow my position</string>
+    <string name="choose_car">Choose your car</string>
+    <string name="quick_controls">Quick controls</string>
+</resources>

@@ -1,0 +1,17 @@
+<resources>
+    <color name="background">#FF0A0D11</color>
+    <color name="surface">#FF11151B</color>
+    <color name="surface_high">#FF1A2029</color>
+    <color name="surface_alt">#FF252C36</color>
+    <color name="segment">#FF465160</color>
+    <color name="glass">#F00D1116</color>
+    <color name="glass_high">#F21B222B</color>
+    <color name="hairline">#1FFFFFFF</color>
+    <color name="divider">#12FFFFFF</color>
+    <color name="ripple">#29FFFFFF</color>
+    <color name="map_shade">#59000000</color>
+    <color name="text_primary">#FFF6F7F9</color>
+    <color name="text_secondary">#FF98A1AE</color>
+    <color name="accent">#FF4C8DFF</color>
+    <color name="alert">#FFFF4D5E</color>
+</resources>

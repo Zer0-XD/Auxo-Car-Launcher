@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:id="@+id/dashboard"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <!-- Driver panel -->
+                <LinearLayout
+                    android:id="@+id/panel"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="36"
+                    android:orientation="vertical"
+                    android:paddingStart="16dp"
+                    android:paddingTop="12dp"
+                    android:paddingEnd="16dp"
+                    android:paddingBottom="8dp">
+
+                    <com.zero.dashflow.SpeedView
+                        android:id="@+id/speed"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="5" />
+
+                    <TextView
+                        android:id="@+id/speed_status"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:paddingTop="6dp"
+                        android:text="@string/gps_waiting"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="13sp" />
+
+                    <com.zero.dashflow.CarView
+                        android:id="@+id/car"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_weight="6"
+                        android:contentDescription="@string/choose_car" />
+
+                    <LinearLayout
+                        android:id="@+id/trip"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:orientation="horizontal">
+
+                        <TextView android:id="@+id/trip_distance" style="@style/StatValue" />
+                        <TextView android:id="@+id/trip_time" style="@style/StatValue" />
+                        <TextView android:id="@+id/trip_average" style="@style/StatValue" />
+                        <TextView android:id="@+id/trip_top" style="@style/StatValue" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <FrameLayout
+                    android:id="@+id/map_area"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="64">
+
+                    <org.maplibre.android.maps.MapView
+                        android:id="@+id/map"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/map_edge" />
+
+                    <LinearLayout
+                        android:id="@+id/status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:layout_margin="12dp"
+                        android:background="@drawable/pill"
+                        android:elevation="3dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="18dp"
+                        android:paddingEnd="18dp">
+
+                        <TextClock
+                            android:id="@+id/clock"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:format12Hour="h:mm"
+                            android:format24Hour="HH:mm"
+                            android:textColor="@color/text_primary"
+                            android:textSize="20sp" />
+
+                        <TextClock
+                            android:id="@+id/date"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:format12Hour="EEE d MMM"
+                            android:format24Hour="EEE d MMM"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/temperature"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="18sp"
+                            android:visibility="gone" />
+                    </LinearLayout>
+
+                    <ImageButton
+                        android:id="@+id/recenter"
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:layout_gravity="bottom|end"
+                        android:layout_marginEnd="12dp"
+                        android:layout_marginBottom="104dp"
+                        android:background="@drawable/fab"
+                        android:contentDescription="@string/recenter"
+                        android:elevation="3dp"
+                        android:scaleType="center"
+                        android:src="@drawable/ic_navigate"
+                        android:tint="@color/accent"
+                        android:visibility="gone" />
+
+                    <LinearLayout
+                        android:id="@+id/media_card"
+                        android:layout_width="match_parent"
+                        android:layout_height="80dp"
+                        android:layout_gravity="bottom"
+                        android:layout_margin="12dp"
+                        android:background="@drawable/glass_card"
+                        android:elevation="3dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="10dp">
+
+                        <ImageView
+                            android:id="@+id/artwork"
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:background="@drawable/art"
+                            android:importantForAccessibility="no" />
+
+                        <LinearLayout
+                            android:id="@+id/track"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="14dp"
+                            android:layout_weight="1"
+                            android:gravity="center_vertical"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/track_title"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:maxLines="1"
+                                android:textColor="@color/text_primary"
+                                android:textSize="18sp" />
+
+                            <TextView
+                                android:id="@+id/track_artist"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:maxLines="1"
+                                android:textColor="@color/text_secondary"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                        <ImageButton
+                            android:id="@+id/previous"
+                            style="@style/IconButton"
+                            android:layout_width="56dp"
+                            android:layout_height="56dp"
+                            android:contentDescription="@string/previous"
+                            android:src="@drawable/ic_previous" />
+
+                        <ImageButton
+                            android:id="@+id/play_pause"
+                            style="@style/IconButton"
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:contentDescription="@string/play_pause"
+                            android:src="@drawable/ic_play" />
+
+                        <ImageButton
+                            android:id="@+id/next"
+                            style="@style/IconButton"
+                            android:layout_width="56dp"
+                            android:layout_height="56dp"
+                            android:contentDescription="@string/next"
+                            android:src="@drawable/ic_next" />
+                    </LinearLayout>
+                </FrameLayout>
+            </LinearLayout>
+
+            <!-- App drawer -->
+            <LinearLayout
+                android:id="@+id/drawer"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clickable="true"
+                android:focusable="true"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="32dp"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginBottom="6dp"
+                    android:fontFamily="@font/figtree_light"
+                    android:text="@string/all_apps"
+                    android:textColor="@color/text_primary"
+                    android:textSize="30sp" />
+
+                <GridView
+                    android:id="@+id/app_grid"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clipToPadding="false"
+                    android:columnWidth="128dp"
+                    android:listSelector="@drawable/row_ripple"
+                    android:numColumns="auto_fit"
+                    android:paddingStart="20dp"
+                    android:paddingEnd="20dp"
+                    android:paddingBottom="16dp"
+                    android:scrollbars="none"
+                    android:stretchMode="columnWidth" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Dock -->
+        <FrameLayout
+            android:id="@+id/dock_bar"
+            android:layout_width="match_parent"
+            android:layout_height="76dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp">
+
+            <ImageButton
+                android:id="@+id/open_settings"
+                style="@style/IconButton"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_gravity="center_vertical|start"
+                android:contentDescription="@string/settings"
+                android:src="@drawable/ic_tune" />
+
+            <ImageButton
+                android:id="@+id/open_quick"
+                style="@style/IconButton"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_gravity="center_vertical|start"
+                android:layout_marginStart="68dp"
+                android:contentDescription="@string/quick_controls"
+                android:src="@drawable/ic_bright" />
+
+            <LinearLayout
+                android:id="@+id/dock"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:orientation="horizontal" />
+
+            <ImageButton
+                android:id="@+id/toggle_apps"
+                style="@style/IconButton"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_gravity="center_vertical|end"
+                android:contentDescription="@string/all_apps"
+                android:src="@drawable/ic_apps" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>
